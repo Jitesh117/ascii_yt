@@ -2,8 +2,7 @@
 
 Terminal ASCII renderer.
 
-<img src="demo.gif" alt="ascii_yt demo" width="100%">
-
+![Demo](demo.gif)
 ## Requirements
 
 - Go 1.24+
